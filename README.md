@@ -1,2 +1,1 @@
-# Nexar.ro---Curat
-Dupa ce alex a incetat colaborarea
+# NexarBun3-MitroiBogdan-NexarBun4
